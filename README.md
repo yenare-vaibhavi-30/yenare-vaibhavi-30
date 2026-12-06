@@ -22,9 +22,9 @@ My background in full-stack development helps me connect AI capabilities with re
 
 **Generative AI:** Google Gemini API, LLM application development
 
-**Backend & Web:** Node.js, Express.js, Angular
+**Backend & Web:** Node.js, Express.js, MongoDB, Angular
 
-**Tools:** Git, GitHub, VS Code, JupyterLab
+**Tools:** Git, GitHub, VS Code, JupyterLab, Postman
 
 ##  Featured Repositories
 
